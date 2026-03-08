@@ -1,0 +1,23 @@
+{
+  "skill_name": "api-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm building a TypeScript data client for internal tools. I need an API that supports browser and Node, aggressive caching, retries with backoff, and plugin extensions for logging + tracing. Please propose multiple API designs and recommend one.",
+      "expected_output": "Provides clarifying questions, weighted criteria, three distinct API designs using different technical pattern stacks, tradeoff matrix, recommendation, implementation blueprint, and references used.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Can you design an auth library API for B2B SaaS with SSO + OAuth providers + session management? I want better-auth level quality, secure defaults, and a migration path from our current ad-hoc auth wrapper.",
+      "expected_output": "Explicitly models trust boundaries, provider adapter contracts, error taxonomy, extension points, migration plan, and rejected patterns rationale.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Help me redesign our frontend query/state API. Team wants tanstack-like ergonomics, deterministic cache keys, optimistic updates, realtime invalidation, and good React/Vue portability.",
+      "expected_output": "Compares candidate designs with clear cache/invalidation semantics, chooses a portable core design, includes plugin strategy, tests, docs, and long-term evolution risks.",
+      "files": []
+    }
+  ]
+}
